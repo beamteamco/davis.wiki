@@ -1,0 +1,1 @@
+[PDF manual on Dropbox](https://www.dropbox.com/s/lxn4a1kmfe5qez8/xrViewer_Documentation_v1.0.0.pdf?dl=0)
