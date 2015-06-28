@@ -1,0 +1,19 @@
+## Before starting experiment
+
+1. Determine if the sample has a good pattern for DIC. If not, speckles it.
+2. Switch to stream mode in DIC GUI. Find rotation angle (ome) for a good face of the sample to be exactly in front of the DIC camera. Make sure that the gauge is centered in the DIC frame. If not change ramsz.
+3. Focus the DIC camera and take a few exposures. Change the exposure time until you get an image with good brightness, contrast.
+4. Open the images in NCORR 2D DIC software and find the strain distribution in the gauge. Since we are at 0 load, the strains should be zero with very small deviation.
+5. Do a test FF exposure with 0.25 s exposure time and attenuators set to ATT = 9 and ATTF = 0. Open the saved GE2 file in heXRD. Look at the intensity of the spots/rings without subtracting dark frame. It should be well below the saturation limit of ~16000 counts.
+6. Increase/decrease the ATT and ATTF settings until you get a good pattern.
+7. Switch to NF mode. Open slits to 0.25mm. Take a few sample exposures with 6s exposure time. Look at the images in imageJ. Type ctrl+shift+C to open the Adjust Brightness/Contrast dialogue. Click on Auto button. Make sure that the NF scans look bright enough.
+8. Load the sample to a reasonable load. Note the displacement. Take a few DIC exposures. Open the images in NCORR. Calculate the strain w.r.t. the no-load DIC exposures. Note the strain. Get the relation between the strain and displacement. You will use this to setup a displacement control experiment in SPEC.
+
+## During the experiment
+1. During NF scan, make sure the TIFF images are being saved. If not, kill the experiment. Type rams_ff_off and rams_nf_on in the SPEC console. Manually type the NF scan command in the terminal. You can copy+paste that from the macro.
+2. During FF scan, open the GE2 files in heXRD. Keep track of the intensity. It should be below 16000 but well above the background.
+3. During loading/unloading. Make sure the load is within bounds and does not suddenly drop to zero. Sudden drop means slipping at grips or fracture. Periodically open DIC images in NCORR and calculate strains w.r.t. the load-free DIC image.
+
+## After experiment
+1. Try grain reconstruction using heXRD or APS code.
+2. Get load data from SPEC.log using the MATLAB script. Calculate strain from NCORR. Plot stuff.
