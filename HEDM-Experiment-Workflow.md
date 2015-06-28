@@ -1,11 +1,11 @@
 ## TL;DR
 
-1. Running the macro: udo name-of-the-macro.spec
-2. Restarting the NF detector: rams_ff_off rams_nf_on
-3. A typical NF scan: scan_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME
-4. A typical FF scan (360 deg): scan_ome_ff NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME
-5. List current slit positions: ws1
-6. List current attenuation: watt
+1. Running the macro: `udo name-of-the-macro.mac`
+2. Restarting the NF detector: `rams_ff_off rams_nf_on`
+3. A typical NF scan: `scan_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
+4. A typical FF scan (360 deg): `scan_ome_ff NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
+5. List current slit positions: `ws1`
+6. List current attenuation: `watt`
 
 ## Before starting experiment
 
@@ -19,7 +19,7 @@
 8. Load the sample to a reasonable load. Note the displacement. Take a few DIC exposures. Open the images in NCORR. Calculate the strain w.r.t. the no-load DIC exposures. Note the strain. Get the relation between the strain and displacement. You will use this to setup a displacement control experiment in SPEC.
 
 ## During the experiment
-1. During NF scan, make sure the TIFF images are being saved. If not, kill the experiment. Type rams_ff_off and rams_nf_on in the SPEC console. Manually type the NF scan command in the terminal. You can copy+paste that from the macro.
+1. During NF scan, make sure the TIFF images are being saved. If not, kill the experiment. Type `rams_ff_off` and `rams_nf_on` in the SPEC console. Manually type the NF scan command in the terminal. You can copy+paste that from the macro.
 2. During FF scan, open the GE2 files in heXRD. Keep track of the intensity. It should be below 16000 but well above the background. Generally the macro will ask for ATT and ATTF. Enter those values.
 3. During loading/unloading. Make sure the load is within bounds and does not suddenly drop to zero. Sudden drop means slipping at grips or fracture. Periodically open DIC images in NCORR and calculate strains w.r.t. the load-free DIC image.
 
