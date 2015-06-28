@@ -1,3 +1,12 @@
+## TL;DR
+
+1. Running the macro: udo name-of-the-macro.spec
+2. Restarting the NF detector: rams_ff_off rams_nf_on
+3. A typical NF scan: scan_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME
+4. A typical FF scan (360 deg): scan_ome_ff NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME
+5. List current slit positions: ws1
+6. List current attenuation: watt
+
 ## Before starting experiment
 
 1. Determine if the sample has a good pattern for DIC. If not, speckles it.
