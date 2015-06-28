@@ -9,7 +9,7 @@
 
 ## Before starting experiment
 
-1. Determine if the sample has a good pattern for DIC. If not, speckles it.
+1. Determine if the sample has a good pattern for DIC. If not, speckle it.
 2. Switch to stream mode in DIC GUI. Find rotation angle (ome) for a good face of the sample to be exactly in front of the DIC camera. Make sure that the gauge is centered in the DIC frame. If not change ramsz.
 3. Focus the DIC camera and take a few exposures. Change the exposure time until you get an image with good brightness, contrast.
 4. Open the images in NCORR 2D DIC software and find the strain distribution in the gauge. Since we are at 0 load, the strains should be zero with very small deviation.
