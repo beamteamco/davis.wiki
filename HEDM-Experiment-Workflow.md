@@ -11,7 +11,7 @@
 
 ## During the experiment
 1. During NF scan, make sure the TIFF images are being saved. If not, kill the experiment. Type rams_ff_off and rams_nf_on in the SPEC console. Manually type the NF scan command in the terminal. You can copy+paste that from the macro.
-2. During FF scan, open the GE2 files in heXRD. Keep track of the intensity. It should be below 16000 but well above the background.
+2. During FF scan, open the GE2 files in heXRD. Keep track of the intensity. It should be below 16000 but well above the background. Generally the macro will ask for ATT and ATTF. Enter those values.
 3. During loading/unloading. Make sure the load is within bounds and does not suddenly drop to zero. Sudden drop means slipping at grips or fracture. Periodically open DIC images in NCORR and calculate strains w.r.t. the load-free DIC image.
 
 ## After experiment
