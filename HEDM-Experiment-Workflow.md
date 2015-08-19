@@ -18,7 +18,7 @@
 7. Switch to NF mode. Open slits to 0.25mm. Take a few sample exposures with 6s exposure time. Look at the images in imageJ. Type ctrl+shift+C to open the Adjust Brightness/Contrast dialogue. Click on Auto button. Make sure that the NF scans look bright enough.
 8. Load the sample to a reasonable load. Note the displacement. Take a few DIC exposures. Open the images in NCORR. Calculate the strain w.r.t. the no-load DIC exposures. Note the strain. Get the relation between the strain and displacement. You will use this to setup a displacement control experiment in SPEC.
 9. **Make sure that omega goes from 0 to 360. If different, make note.**
-10. **Ask what is the orientation of the detector w.r.t. lab frame.**
+10. **Ask what is the orientation of the detector w.r.t. lab frame. Make note.**
 
 ## During the experiment
 1. During NF scan, make sure the TIFF images are being saved. If not, kill the experiment. Type `rams_ff_off` and `rams_nf_on` in the SPEC console. Manually type the NF scan command in the terminal. You can copy+paste that from the macro.
