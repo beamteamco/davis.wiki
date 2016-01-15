@@ -1,1 +1,0 @@
-The unpacking tool is designed to unpack the .ge2 files into its containing images. Using this tool is straightforward. To start, open up the xrViewer Application, and select “File”->”Unpack .ge2”. This will open up the unpacking tool. Select the .ge2 file that you are interested in unpacking by clicking the folder icon.
