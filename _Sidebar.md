@@ -1,3 +1,0 @@
-xrViewer Quicklinks
-
-* test
